@@ -10,17 +10,18 @@ async function get_contacts(
   options = {},
 ) {
   const url =
-    "https://wakecountync-energovpub.tylerhost.net/apps/selfservice/api/energov/entity/contacts/search/search";
+    "https://beaufortcountysc-energovpub.tylerhost.net/apps/selfservice/api/energov/entity/contacts/search/search";
 
   const headers = {
     accept: "application/json, text/plain, */*",
     "accept-language": "en-US,en;q=0.9",
     "cache-control": "no-cache",
     "content-type": "application/json;charset=UTF-8",
-    origin: "https://wakecountync-energovpub.tylerhost.net",
+    origin: "https://beaufortcountysc-energovpub.tylerhost.net",
     pragma: "no-cache",
     priority: "u=1, i",
-    referer: "https://wakecountync-energovpub.tylerhost.net/apps/SelfService",
+    referer:
+      "https://beaufortcountysc-energovpub.tylerhost.net/apps/SelfService",
     "sec-ch-ua":
       '"Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"',
     "sec-ch-ua-mobile": "?0",

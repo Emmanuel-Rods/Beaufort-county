@@ -7,7 +7,7 @@
  */
 async function get_summary(entityId, moduleId = 1) {
   // Construct the URL dynamically using the provided IDs
-  const url = `https://wakecountync-energovpub.tylerhost.net/apps/selfservice/api/energov/workflow/summary/activities/${moduleId}/${entityId}`;
+  const url = `https://beaufortcountysc-energovpub.tylerhost.net/apps/selfservice/api/energov/workflow/summary/activities/${moduleId}/${entityId}`;
 
   const headers = {
     accept: "application/json, text/plain, */*",
@@ -15,7 +15,8 @@ async function get_summary(entityId, moduleId = 1) {
     "cache-control": "no-cache",
     pragma: "no-cache",
     priority: "u=1, i",
-    referer: "https://wakecountync-energovpub.tylerhost.net/apps/SelfService",
+    referer:
+      "https://beaufortcountysc-energovpub.tylerhost.net/apps/SelfService",
     "sec-ch-ua":
       '"Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"',
     "sec-ch-ua-mobile": "?0",

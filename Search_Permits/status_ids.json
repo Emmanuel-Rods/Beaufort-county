@@ -1,29 +1,19 @@
 {
     "Result": [
         {
-            "PermitStatusId": "0c749683-8166-43b8-9aa3-bf220435149f",
-            "Name": "Application Incomplete",
-            "Description": "Status is used for when a application is incomplete and waiting on customer action.  This will help the customer on the portal know the status of their permit."
-        },
-        {
-            "PermitStatusId": "92898509-31f9-4ffb-9a40-b11b9b49c5b6",
-            "Name": "Approved",
-            "Description": ""
-        },
-        {
             "PermitStatusId": "a99088bd-b9ae-4f5e-b7cd-995dcfb12ac3",
             "Name": "Complete",
             "Description": "Complete.  This status means the permit work is completed, and approved."
         },
         {
+            "PermitStatusId": "b113179a-2691-c9af-5874-efa764ad06c4",
+            "Name": "CS Test",
+            "Description": "Christina's Test Permit Status"
+        },
+        {
             "PermitStatusId": "fb9d361e-2484-4a59-a131-07547fcb44f0",
             "Name": "Denied",
             "Description": "Status used if the application has been denied and will not be issued"
-        },
-        {
-            "PermitStatusId": "c6ade350-a68e-43a7-a6c5-124989409564",
-            "Name": "Disapproved",
-            "Description": ""
         },
         {
             "PermitStatusId": "486d9638-0665-4e42-80d7-070607fb046f",
@@ -36,19 +26,9 @@
             "Description": "In Review.  This status is used when the permit is in plan review and not issued yet."
         },
         {
-            "PermitStatusId": "1ef50016-e14f-4388-8d3a-0e308004a56e",
-            "Name": "Inactive",
-            "Description": "This status is used when a application is waiting on customer action but longer than 6 months."
-        },
-        {
             "PermitStatusId": "f8b6324d-f3b0-4efc-be19-e171ae0410d4",
             "Name": "Issued",
             "Description": "Issued.  This status means the permit work is in progress."
-        },
-        {
-            "PermitStatusId": "51dcbd2a-68cc-45f0-aced-217b96b80e47",
-            "Name": "Non-Compliant ",
-            "Description": "A permit has been issued, but conditions have changed so that the project no longer conforms to the rules, requirements or regulations under which the permit was issued."
         },
         {
             "PermitStatusId": "bd86d592-573d-4924-93a1-22cd7d8b1940",
@@ -56,19 +36,19 @@
             "Description": "On Hold.  This status is used if the permit work is on hold for some reason other than Stop Work Order which has its own status."
         },
         {
-            "PermitStatusId": "d4938ce3-a7f1-47da-8f78-525dc86e5f07",
-            "Name": "On Hold - Customer Action Required",
-            "Description": "On Hold, need customer action to remove hold"
+            "PermitStatusId": "7427d4bd-e5fe-4147-85d0-3197310e771f",
+            "Name": "Plan Approval Expired",
+            "Description": "This status is used to delineate permits that have plans that have been approved, but the permit was never issued."
         },
         {
-            "PermitStatusId": "bb697bb7-7638-4b17-89a9-e870e89c8253",
-            "Name": "Pending Approval",
-            "Description": "Pending other application approvals"
+            "PermitStatusId": "3a9c3324-906b-c862-bfe4-551e7fa7eb71",
+            "Name": "Refund",
+            "Description": "Refund.  This status should be used if the permit is no longer valid and is waiting refund"
         },
         {
-            "PermitStatusId": "da689121-4eea-4d24-a155-3b13ebfc6b62",
-            "Name": "Revoked",
-            "Description": "Permanently removing the authority to continue under the conditions specific to the permit issued."
+            "PermitStatusId": "ddf4cf3a-94ea-41dd-12e1-387431c309ef",
+            "Name": "Rejected",
+            "Description": "Rejected"
         },
         {
             "PermitStatusId": "de2833ae-09cf-418b-abad-76db8f207e6a",
@@ -86,19 +66,15 @@
             "Description": "Submitted, Online.  This status is used as a default for online submissions that haven't had their review started yet."
         },
         {
-            "PermitStatusId": "40b8ee3a-1d7f-469d-a325-b377bd971e61",
-            "Name": "Under Violation",
-            "Description": ""
-        },
-        {
             "PermitStatusId": "b2cd9836-2368-412d-b584-40dfd4fe28c0",
             "Name": "Void",
             "Description": "Void.  This status should be used if the permit is no longer valid.  This status should be used instead of deleting the permit."
-        },
-        {
-            "PermitStatusId": "3e571b66-6d05-4300-b68e-66f57e8efcde",
-            "Name": "Withdrawn",
-            "Description": ""
         }
-    ]
+    ],
+    "Success": true,
+    "ErrorMessage": "",
+    "ValidationErrorMessage": "",
+    "ConcurrencyErrorMessage": "",
+    "StatusCode": 200,
+    "BrokenRules": []
 }
